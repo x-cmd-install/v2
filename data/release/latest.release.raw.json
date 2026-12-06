@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8266679,
       "digest": "sha256:51059d10bee61a563c5ae07b0955d86af1d0545506f0b6692413d2089b5930ae",
-      "download_count": 41,
+      "download_count": 43,
       "created_at": "2026-11-29T22:26:15Z",
       "updated_at": "2026-11-29T22:26:15Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-2.3.6-1.0.x86_64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23139730,
       "digest": "sha256:9adbdf06e4ea77c2e005492c9e4ce5bd96a90aaa3fcb71df656b1d534ab1d75b",
-      "download_count": 45,
+      "download_count": 47,
       "created_at": "2026-11-29T22:26:15Z",
       "updated_at": "2026-11-29T22:26:16Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-darwin-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:92775d773e01ab9d7bc000677fa8b432bea26d11bcd0bcf7f18e0633ad9c012e",
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2026-11-29T22:26:15Z",
       "updated_at": "2026-11-29T22:26:15Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-darwin-arm64.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 24064160,
       "digest": "sha256:20e948ec79518c5b965482eff4f94c6238780650f04c71a75e7e5184de898230",
-      "download_count": 277,
+      "download_count": 293,
       "created_at": "2026-11-29T22:26:16Z",
       "updated_at": "2026-11-29T22:26:17Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:a9a97955d91c54d2a3bbbb50f9e28ee094cdb7358ac50b8197e001cd8f5eb5a2",
-      "download_count": 66,
+      "download_count": 71,
       "created_at": "2026-11-29T22:26:16Z",
       "updated_at": "2026-11-29T22:26:17Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-amd64.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 22544544,
       "digest": "sha256:c47768df0610b5293edb7b10675b66efe9d5c9899b1076d51a3585a1a00d9614",
-      "download_count": 76,
+      "download_count": 80,
       "created_at": "2026-11-29T22:26:16Z",
       "updated_at": "2026-11-29T22:26:17Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 23462048,
       "digest": "sha256:3fc5c4c6565eb4e18f8cb4d4ea0671126d9fd539f5260a8021714da0a50e2b76",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-29T22:26:17Z",
       "updated_at": "2026-11-29T22:26:18Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv5"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 23330976,
       "digest": "sha256:72ef995d4feffb7295ba71274f296f15e81ced060f144a2b9a8942b2e60972b8",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-11-29T22:26:17Z",
       "updated_at": "2026-11-29T22:26:18Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv6"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 23330976,
       "digest": "sha256:7599846ab2d13607dc3cdbba93f3d9bb6813db22fc741e335187a5ab4b0d3a8a",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-11-29T22:26:18Z",
       "updated_at": "2026-11-29T22:26:19Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv7"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:909f6294de150317efe6180eacf85b187c38b2a3b43c1bbbf99bbe66d93eccbf",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-11-29T22:26:18Z",
       "updated_at": "2026-11-29T22:26:19Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-openbsd-amd64.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 7565220,
       "digest": "sha256:3eee27d4b3da4ec54c8b49aa2601c906e92f968c50a9398aa30ad0558734dfc4",
-      "download_count": 139,
+      "download_count": 157,
       "created_at": "2026-11-29T22:26:19Z",
       "updated_at": "2026-11-29T22:26:19Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux_2.3.6_amd64.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 6517256,
       "digest": "sha256:b9c1fe7b4cad7f2d11d4d8343f4048f8c4c38986fa8b7140b652e95e5dc438cf",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-29T22:26:19Z",
       "updated_at": "2026-11-29T22:26:19Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.6/miniflux_2.3.6_armhf.deb"
