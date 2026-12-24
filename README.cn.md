@@ -14,11 +14,11 @@ x install v2
 
 ## 代码洞察
 
-合计: **110,453** 行代码（覆盖前 5 种语言、共 **605** 个文件）。
+合计: **110,476** 行代码（覆盖前 5 种语言、共 **605** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 77,346 | 4,125 | 13,081 | 507 |
+| Go | 77,369 | 4,127 | 13,082 | 507 |
 | Json | 19,089 | 0 | 0 | 28 |
 | Html | 5,610 | 125 | 1,069 | 46 |
 | Xml | 4,986 | 1 | 95 | 18 |
@@ -42,60 +42,60 @@ x install v2
 
 ## 发布
 
-- **最新版本**: `2.3.6` (2026-11-29)
-- **最近提交**: 2026-12-23
+- **最新版本**: `2.3.7` (2026-12-24)
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 27 个
 
 ## 流行度
 
-- **Star**: 10,060 · **Fork**: 1,006 · **开放 issue**: 1,571 · **贡献者**: 324
+- **Star**: 10,061 · **Fork**: 1,007 · **开放 issue**: 1,572 · **贡献者**: 325
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 2557 · **开放 PR**: 27 · **已关闭 issue**: 1310 · **开放 issue**: 261 · **提交数**: 3285
+- **发布数**: 86 · **已合并 PR**: 2561 · **开放 PR**: 28 · **已关闭 issue**: 1311 · **开放 issue**: 261 · **提交数**: 3289
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 134 | 11 | 4 | 4 | 89 |
-| last60d | 2026-10-24 | 2 | 175 | 19 | 11 | 7 | 182 |
-| 90d | 2026-09-24 | 3 | 200 | 21 | 16 | 7 | 218 |
-| last180d | 2026-06-26 | 5 | 262 | 27 | 30 | 22 | 282 |
-| 360d | 2025-12-28 | 11 | 605 | 27 | 65 | 47 | 643 |
-| last720d | 2025-01-02 | 22 | 1170 | 27 | 195 | 98 | 1304 |
+| 30d | 2026-11-24 | 2 | 135 | 12 | 5 | 4 | 93 |
+| last60d | 2026-10-25 | 3 | 179 | 20 | 11 | 6 | 186 |
+| 90d | 2026-09-25 | 4 | 204 | 21 | 17 | 7 | 222 |
+| last180d | 2026-06-27 | 6 | 265 | 28 | 30 | 22 | 286 |
+| 360d | 2025-12-29 | 12 | 606 | 28 | 66 | 47 | 647 |
+| last720d | 2025-01-03 | 23 | 1173 | 28 | 196 | 98 | 1308 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [miniflux-2.3.6-1.0.x86_64.rpm](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-2.3.6-1.0.x86_64.rpm) | 7.9 MiB | `runtime/rpm/x86_64` |
-| [miniflux-darwin-amd64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-darwin-amd64) | 23.4 MiB | `native/darwin/x64` |
-| [miniflux-darwin-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-darwin-amd64.sha256) | 88 B | `native/darwin/x64` |
-| [miniflux-darwin-arm64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-darwin-arm64) | 22.1 MiB | `native/darwin/arm64` |
-| [miniflux-darwin-arm64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-darwin-arm64.sha256) | 88 B | `native/darwin/arm64` |
-| [miniflux-freebsd-amd64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-freebsd-amd64) | 22.9 MiB | `other` |
-| [miniflux-freebsd-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-freebsd-amd64.sha256) | 89 B | `other` |
-| [miniflux-freebsd-arm64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-freebsd-arm64) | 21.5 MiB | `other` |
-| [miniflux-freebsd-arm64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-freebsd-arm64.sha256) | 89 B | `other` |
-| [miniflux-linux-amd64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-amd64) | 22.9 MiB | `native/linux/x64` |
-| [miniflux-linux-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-amd64.sha256) | 87 B | `native/linux/x64` |
-| [miniflux-linux-arm64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-arm64) | 21.5 MiB | `native/linux/arm64` |
-| [miniflux-linux-arm64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-arm64.sha256) | 87 B | `native/linux/arm64` |
-| [miniflux-linux-armv5](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv5) | 22.4 MiB | `native/linux/arm` |
-| [miniflux-linux-armv5.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv5.sha256) | 87 B | `native/linux/arm` |
-| [miniflux-linux-armv6](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv6) | 22.3 MiB | `native/linux/arm` |
-| [miniflux-linux-armv6.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv6.sha256) | 87 B | `native/linux/arm` |
-| [miniflux-linux-armv7](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv7) | 22.3 MiB | `native/linux/arm` |
-| [miniflux-linux-armv7.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-armv7.sha256) | 87 B | `native/linux/arm` |
-| [miniflux-linux-riscv64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-riscv64) | 20.6 MiB | `native/linux/riscv64` |
-| [miniflux-linux-riscv64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-linux-riscv64.sha256) | 89 B | `native/linux/riscv64` |
-| [miniflux-openbsd-amd64](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-openbsd-amd64) | 22.9 MiB | `other` |
-| [miniflux-openbsd-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux-openbsd-amd64.sha256) | 89 B | `other` |
-| [miniflux_2.3.6_amd64.deb](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux_2.3.6_amd64.deb) | 7.2 MiB | `runtime/deb/amd64` |
-| [miniflux_2.3.6_arm64.deb](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux_2.3.6_arm64.deb) | 6.3 MiB | `runtime/deb/arm64` |
-| [miniflux_2.3.6_armhf.deb](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux_2.3.6_armhf.deb) | 6.2 MiB | `runtime/deb/armhf` |
-| [miniflux_2.3.6_riscv64.deb](https://github.com/miniflux/v2/releases/download/2.3.6/miniflux_2.3.6_riscv64.deb) | 6.6 MiB | `runtime/deb/riscv64` |
+| [miniflux-2.3.7-1.0.x86_64.rpm](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-2.3.7-1.0.x86_64.rpm) | 7.9 MiB | `runtime/rpm/x86_64` |
+| [miniflux-darwin-amd64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-amd64) | 23.6 MiB | `native/darwin/x64` |
+| [miniflux-darwin-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-amd64.sha256) | 88 B | `native/darwin/x64` |
+| [miniflux-darwin-arm64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-arm64) | 22.2 MiB | `native/darwin/arm64` |
+| [miniflux-darwin-arm64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-arm64.sha256) | 88 B | `native/darwin/arm64` |
+| [miniflux-freebsd-amd64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-amd64) | 23.0 MiB | `other` |
+| [miniflux-freebsd-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-amd64.sha256) | 89 B | `other` |
+| [miniflux-freebsd-arm64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-arm64) | 21.6 MiB | `other` |
+| [miniflux-freebsd-arm64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-arm64.sha256) | 89 B | `other` |
+| [miniflux-linux-amd64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-amd64) | 23.1 MiB | `native/linux/x64` |
+| [miniflux-linux-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-amd64.sha256) | 87 B | `native/linux/x64` |
+| [miniflux-linux-arm64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-arm64) | 21.6 MiB | `native/linux/arm64` |
+| [miniflux-linux-arm64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-arm64.sha256) | 87 B | `native/linux/arm64` |
+| [miniflux-linux-armv5](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv5) | 22.6 MiB | `native/linux/arm` |
+| [miniflux-linux-armv5.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv5.sha256) | 87 B | `native/linux/arm` |
+| [miniflux-linux-armv6](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv6) | 22.4 MiB | `native/linux/arm` |
+| [miniflux-linux-armv6.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv6.sha256) | 87 B | `native/linux/arm` |
+| [miniflux-linux-armv7](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv7) | 22.4 MiB | `native/linux/arm` |
+| [miniflux-linux-armv7.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv7.sha256) | 87 B | `native/linux/arm` |
+| [miniflux-linux-riscv64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-riscv64) | 20.7 MiB | `native/linux/riscv64` |
+| [miniflux-linux-riscv64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-riscv64.sha256) | 89 B | `native/linux/riscv64` |
+| [miniflux-openbsd-amd64](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-openbsd-amd64) | 23.0 MiB | `other` |
+| [miniflux-openbsd-amd64.sha256](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-openbsd-amd64.sha256) | 89 B | `other` |
+| [miniflux_2.3.7_amd64.deb](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_amd64.deb) | 7.2 MiB | `runtime/deb/amd64` |
+| [miniflux_2.3.7_arm64.deb](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_arm64.deb) | 6.3 MiB | `runtime/deb/arm64` |
+| [miniflux_2.3.7_armhf.deb](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_armhf.deb) | 6.2 MiB | `runtime/deb/armhf` |
+| [miniflux_2.3.7_riscv64.deb](https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_riscv64.deb) | 6.6 MiB | `runtime/deb/riscv64` |
 
 ## 改进这些数据
 
@@ -106,4 +106,4 @@ v2 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T07:07:46Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:43:04Z._
