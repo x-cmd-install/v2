@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8277379,
       "digest": "sha256:d0ff8927144dd9c4ab166804bbb8d46ef32b6095a333e704b864feff269cb922",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-24T00:51:45Z",
       "updated_at": "2026-12-24T00:51:46Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-2.3.7-1.0.x86_64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 24707200,
       "digest": "sha256:cd83e2fe5baed0c4fde2e7277cbe76ca9e351777988985d4bdb67ededd822404",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-24T00:51:45Z",
       "updated_at": "2026-12-24T00:51:47Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:7ff7f36a3c4aa0f8e1058cd87ee4d165373c25e3f6a33f9ff57e3ee57349e34d",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-24T00:51:45Z",
       "updated_at": "2026-12-24T00:51:45Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-amd64.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23273138,
       "digest": "sha256:e523087323be5069116617c69249386436c70cc7e8a9f4c49304a8c076130e6d",
-      "download_count": 16,
+      "download_count": 25,
       "created_at": "2026-12-24T00:51:45Z",
       "updated_at": "2026-12-24T00:51:47Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:41a6ef153a839a6b665db6898a1d22b06dd53c3b6f24678df1a21f8b5b8b5055",
-      "download_count": 18,
+      "download_count": 23,
       "created_at": "2026-12-24T00:51:45Z",
       "updated_at": "2026-12-24T00:51:46Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-darwin-arm64.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 24141994,
       "digest": "sha256:b4fcebef50aaea6c0149ea77297f4cea9f6a81b1894628127b50942a289d3549",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-24T00:51:46Z",
       "updated_at": "2026-12-24T00:51:47Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-amd64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:cf3350fa31ac6a98b86ec6c82bdfdd28f88c9cee62d3e1c408773ac42367e5ce",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-24T00:51:46Z",
       "updated_at": "2026-12-24T00:51:47Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-amd64.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 22610090,
       "digest": "sha256:9fc547e71f8994bc34d330b966a448507bc339d772ef74d192cbcfa8b7b9033f",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-24T00:51:46Z",
       "updated_at": "2026-12-24T00:51:48Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:a44ecbbd726017f20d31297af1c7939c4fe8b25c507660abe03046e17e58ee14",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-24T00:51:47Z",
       "updated_at": "2026-12-24T00:51:47Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-freebsd-arm64.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 24203424,
       "digest": "sha256:3b42bb6e3137c0990b0c057d2f06843a2d0ddea24ba1d19dd722d3f226819e58",
-      "download_count": 85,
+      "download_count": 142,
       "created_at": "2026-12-24T00:51:47Z",
       "updated_at": "2026-12-24T00:51:49Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:cad4bf7e0a10092707173cb9bc966c743fd4abf0fb3121db83865a0d392d1d92",
-      "download_count": 41,
+      "download_count": 49,
       "created_at": "2026-12-24T00:51:48Z",
       "updated_at": "2026-12-24T00:51:48Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-amd64.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 22675616,
       "digest": "sha256:480da1196cb609e29faf31d5a3b137fb29cdef378cf106bbff32bc6391683e40",
-      "download_count": 24,
+      "download_count": 35,
       "created_at": "2026-12-24T00:51:48Z",
       "updated_at": "2026-12-24T00:51:50Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:2272f43136505ebbdb4f65f6d96fc66b048ec9d8231a37aa2f6176c036a1df39",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2026-12-24T00:51:48Z",
       "updated_at": "2026-12-24T00:51:48Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-arm64.sha256"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 23658656,
       "digest": "sha256:4ff7eb70804cba0d4315aeadad8ac033046359f69b8aed595f2e874e11181974",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-24T00:51:48Z",
       "updated_at": "2026-12-24T00:51:51Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv5"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:1d3beb61853c6cbb69adb01c280e09adfd68e58920841ca2a73833c8d59c2b27",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-24T00:51:48Z",
       "updated_at": "2026-12-24T00:51:49Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv5.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 23527584,
       "digest": "sha256:67126c764d68b40d8c7723d3a54d4174e354691512e5d5f1e9fd20022a587de0",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-24T00:51:49Z",
       "updated_at": "2026-12-24T00:51:50Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv6"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:3c83b6c794e0e8bcdbc373c13fc60c5a83d75398c57bc59ad38692c1dc12e5c3",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-24T00:51:49Z",
       "updated_at": "2026-12-24T00:51:49Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv6.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 23527584,
       "digest": "sha256:939b66b2cbcf9aa6322574237711be9a996e42470d833df78ea75f0df2777aca",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-12-24T00:51:49Z",
       "updated_at": "2026-12-24T00:51:51Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv7"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:c75d2aa042d8470f0f8162a9ac49d435cfa4a35f9387f4048a9e3c32395ad966",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-12-24T00:51:50Z",
       "updated_at": "2026-12-24T00:51:50Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-armv7.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 21692576,
       "digest": "sha256:64685a1201efd5482c3c052bf605d09bf53da1d03f65e87850ebff0ce8693e5e",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-24T00:51:50Z",
       "updated_at": "2026-12-24T00:51:58Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-riscv64"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:6d548799a4f4dae4948fd9f70a69d9f303cb27979ccc83c84c4fe3ebbde0f8cf",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-24T00:51:51Z",
       "updated_at": "2026-12-24T00:51:51Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-linux-riscv64.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 24158491,
       "digest": "sha256:5e19984a32d8edbf023e022562ff41017c53c54efce2de61a54660cc0845b047",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-12-24T00:51:51Z",
       "updated_at": "2026-12-24T00:51:53Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-openbsd-amd64"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:0caa2e1ed55ce4268384b46e7eeb618b4bef7412edfd2d68b649f842221dc79e",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-24T00:51:51Z",
       "updated_at": "2026-12-24T00:51:52Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux-openbsd-amd64.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 7592660,
       "digest": "sha256:90090bb08a5d7775ce417b00c4be64cc73ac04d1b6e8868f28ef148eae0f2811",
-      "download_count": 54,
+      "download_count": 88,
       "created_at": "2026-12-24T00:51:51Z",
       "updated_at": "2026-12-24T00:51:52Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_amd64.deb"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 6594276,
       "digest": "sha256:bcbeab2b0131311ae954f6ea55fc57e3c48caee46f929b3127846ce1f7f50e0e",
-      "download_count": 11,
+      "download_count": 17,
       "created_at": "2026-12-24T00:51:51Z",
       "updated_at": "2026-12-24T00:51:52Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_arm64.deb"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 6550740,
       "digest": "sha256:6fc5f1067c996cc7ace28908b13649e886c39dcfab2f036f82b227dba69fbf8d",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-24T00:51:52Z",
       "updated_at": "2026-12-24T00:51:53Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_armhf.deb"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 6968668,
       "digest": "sha256:d8beeb2a9d7b43e399b16357abd8ac11b44875b675af6c26a8ed091d3f294181",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-24T00:51:53Z",
       "updated_at": "2026-12-24T00:51:53Z",
       "browser_download_url": "https://github.com/miniflux/v2/releases/download/2.3.7/miniflux_2.3.7_riscv64.deb"
@@ -1014,13 +1014,13 @@
   "body": "### New features\n\n- **API improvements**\n  - Endpoints that take a JSON body now require the `Content-Type: application/json` header and return `415 Unsupported Media Type` without it. This stops other websites from submitting hidden JSON through a form. **If you call the API from your own scripts, make sure they send this header.** The official Go and Python clients already do, and `POST /v1/import` still accepts any content type.\n  - `POST /v1/import` now returns the number of feeds created and already existing, and the list of skipped feeds.\n\n- **Integrations**\n  - Gotify notifications can now be turned on for each feed, with an optional token per feed. **If you already use Gotify, your current feeds keep sending notifications, but you need to turn it on for each new feed.**\n\n- **OPML import**\n  - Invalid feeds are now skipped and reported instead of stopping the import halfway.\n\n- **Feed content**\n  - Kept `language-*` classes on `code` and `pre` elements, so API clients can highlight code blocks.\n  - Allowed `nano:` payment links.\n\n- **Media proxy**\n  - Added the `MEDIA_PROXY_HTTP_CLIENT_PROXY` option to fetch media through a proxy.\n\n- **Builds**\n  - Prometheus support can now be left out of custom builds with the `noprometheus` build tag. Official builds still include it.\n  - Building from source now requires Go 1.27.\n\n### Performance improvements\n\n- Entries that have not changed are no longer rewritten when a feed is refreshed, which reduces database writes and table bloat.\n\n### Security\n\n- Refused Basic authentication on API requests that change data and come from a browser (with an `Origin` header), so another website can't reuse saved credentials. API keys are not affected.\n- **Usernames can no longer be changed while `AUTH_PROXY_HEADER` is set.** Previously, a user could take the username of someone who had not signed in yet and gain access to that person's future account.\n- Fixed a race condition where a slow account update, such as a password change, could restore administrator rights that had just been removed.\n- Limited integration responses to 1 MiB, so a malicious server can't make Miniflux run out of memory.\n- Escaped feed data in Matrix and Telegram notifications, so a feed can't inject HTML into messages. This also fixes Telegram rejecting titles with characters such as `<` or `&`.\n- Blocked more non-public addresses in the server-side request forgery filter: `192.0.0.0/24`, the IPv4 documentation ranges, and the Teredo range `2001::/32`.\n- Logged a warning and showed it in the settings when a passkey may have been copied.\n- Hardened the systemd unit of the Debian and RPM packages: fewer capabilities, a system call filter, and restricted network address families.\n\n### Bug fixes\n\n- **Configuration**\n  - **Invalid values for `CLEANUP_ARCHIVE_READ_DAYS`, `CLEANUP_ARCHIVE_UNREAD_DAYS`, and `CLEANUP_REMOVE_SESSIONS_DAYS` now prevent Miniflux from starting.** Previously, a value such as `never` was silently replaced by the default, so entries were still archived. Use `-1` to disable archiving.\n\n- **Feeds**\n  - Fixed `EntryDate` filter rules with a typo, such as `max-age:30days`, being accepted. As a keep rule, they silently dropped every new entry.\n  - Trimmed spaces around feed URLs and category names in OPML files, which caused failed imports and duplicate categories.\n  - Kept line breaks in plain-text JSON Feed entries.\n  - Left trailing punctuation out of links in media descriptions.\n  - Fixed the `dnt=1` parameter on Vimeo videos whose URL has a fragment.\n  - Showed more specific errors for timeouts, empty responses, and invalid or expired TLS certificates.\n  - Showed an error on the feed when its content can't be read. Previously, it was only logged.\n  - Updated the rules for Heise, so articles show their full text and photos again.\n\n- **Web UI**\n  - Returned to the requested page after signing in with OAuth2, and fixed an error when a session expired before submitting a form.\n  - The audio and video player now tries the other media files of an entry when the first one doesn't work.\n  - Entries opened from a tag page now follow the \"Read articles by opening external links\" setting.\n  - Hid the save button for users who only have Apprise, Discord, or Slack enabled, since these only send notifications.\n  - Fixed the display of lists inside alert messages.\n\n- **API**\n  - Returned `400 Bad Request` instead of a server error for invalid OPML documents.\n  - Returned `400 Bad Request` for an invalid `feed_id` or `category_id` filter on `GET /v1/categories/{categoryID}/entries` and `GET /v1/feeds/{feedID}/entries`, instead of ignoring it.\n  - Returned `404 Not Found` instead of a server error when starring an entry that doesn't exist.\n\n- **Integrations**\n  - Matrix: logged out after sending notifications. Previously, each batch registered a new device until the account reached its limit and notifications stopped.\n  - LinkTaco: fixed a broken character at the end of long descriptions.\n  - Closed connections after each request, so idle connections no longer pile up.\n\n### Localization\n\n- Added Swedish (`sv_SE`) translation.\n- Updated Galician (`gl_ES`), Polish (`pl_PL`), Russian (`ru_RU`), and Traditional Chinese (`zh_TW`) translations.\n\n### Documentation\n\n- Moved the configuration, command line, rules, webhooks, translation, and REST API documentation to the [Git repository](https://github.com/miniflux/v2), so each release includes the documentation that matches it.\n- Updated the documentation link in the packaged `/etc/miniflux.conf`. **If you edited this file, the Debian package asks what to do with it during the upgrade: keep your current version, which is the default.** For unattended upgrades, pass `--force-confold` to `dpkg`.\n- Rewrote the contributing guide and clarified the security policy.\n- Replaced the removed `DEBUG` option with `LOG_LEVEL` in the basic Docker Compose example.\n\n### Dependencies\n\n- Updated Go to 1.27, the Alpine Docker image to 3.25, and several Go modules.\n\n---\n\nAs always, thank you to all contributors who helped improve Miniflux in this release.\n",
   "reactions": {
     "url": "https://api.github.com/repos/miniflux/v2/releases/495444444/reactions",
-    "total_count": 9,
-    "+1": 2,
+    "total_count": 13,
+    "+1": 4,
     "-1": 0,
     "laugh": 0,
-    "hooray": 4,
+    "hooray": 5,
     "confused": 0,
-    "heart": 2,
+    "heart": 3,
     "rocket": 1,
     "eyes": 0
   }
