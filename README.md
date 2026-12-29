@@ -14,11 +14,11 @@ x install v2
 
 ## Code insight
 
-Total: **111,420** lines of code across **606** files in the top 5 languages.
+Total: **111,493** lines of code across **606** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 77,646 | 4,160 | 13,126 | 507 |
+| Go | 77,719 | 4,161 | 13,137 | 507 |
 | Json | 19,755 | 0 | 0 | 29 |
 | Html | 5,611 | 125 | 1,069 | 46 |
 | Xml | 4,986 | 1 | 95 | 18 |
@@ -33,27 +33,27 @@ Total: **111,420** lines of code across **606** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.3.7` (2026-12-24)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 10,094 · **Forks**: 1,018 · **Open issues**: 1,576 · **Contributors**: 331
+- **Stars**: 10,095 · **Forks**: 1,020 · **Open issues**: 1,576 · **Contributors**: 333
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 2572 · **Open PRs**: 30 · **Closed issues**: 1314 · **Open issues**: 262 · **Commits**: 3301
+- **Releases**: 86 · **Merged PRs**: 2574 · **Open PRs**: 30 · **Closed issues**: 1314 · **Open issues**: 262 · **Commits**: 3303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 80 | 12 | 8 | 5 | 61 |
-| last60d | 2026-10-29 | 3 | 182 | 22 | 12 | 7 | 174 |
-| 90d | 2026-09-29 | 4 | 214 | 23 | 19 | 8 | 232 |
-| last180d | 2026-07-01 | 5 | 272 | 30 | 33 | 23 | 283 |
-| 360d | 2026-01-02 | 12 | 615 | 30 | 69 | 48 | 651 |
-| last720d | 2025-01-07 | 23 | 1176 | 30 | 196 | 98 | 1320 |
+| 30d | 2026-11-29 | 2 | 81 | 12 | 8 | 4 | 63 |
+| last60d | 2026-10-30 | 3 | 183 | 22 | 12 | 7 | 176 |
+| 90d | 2026-09-30 | 4 | 215 | 23 | 19 | 8 | 234 |
+| last180d | 2026-07-02 | 5 | 268 | 30 | 32 | 23 | 285 |
+| 360d | 2026-01-03 | 12 | 617 | 30 | 69 | 48 | 653 |
+| last720d | 2025-01-08 | 23 | 1178 | 30 | 196 | 97 | 1322 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for v2 lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:25:01Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:31Z._
