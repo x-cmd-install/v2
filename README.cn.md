@@ -24,6 +24,16 @@ x install v2
 | Xml | 4,986 | 1 | 95 | 18 |
 | Css | 1,543 | 38 | 357 | 6 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.6 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (1/10) — Found 5/26 approved changesets -- score normalized to 1
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/miniflux/v2>
@@ -38,7 +48,7 @@ x install v2
 
 ## 流行度
 
-- **Star**: 10,095 · **Fork**: 1,020 · **开放 issue**: 1,576 · **贡献者**: 333
+- **Star**: 10,100 · **Fork**: 1,020 · **开放 issue**: 1,576 · **贡献者**: 333
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install v2
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 81 | 12 | 8 | 4 | 63 |
-| last60d | 2026-10-30 | 3 | 183 | 22 | 12 | 7 | 176 |
-| 90d | 2026-09-30 | 4 | 215 | 23 | 19 | 8 | 234 |
-| last180d | 2026-07-02 | 5 | 268 | 30 | 32 | 23 | 285 |
-| 360d | 2026-01-03 | 12 | 617 | 30 | 69 | 48 | 653 |
-| last720d | 2025-01-08 | 23 | 1178 | 30 | 196 | 97 | 1322 |
+| 30d | 2026-11-30 | 1 | 79 | 12 | 8 | 4 | 63 |
+| last60d | 2026-10-31 | 3 | 176 | 22 | 11 | 7 | 176 |
+| 90d | 2026-10-01 | 4 | 214 | 23 | 19 | 8 | 234 |
+| last180d | 2026-07-03 | 5 | 267 | 30 | 32 | 23 | 285 |
+| 360d | 2026-01-04 | 12 | 616 | 30 | 69 | 48 | 653 |
+| last720d | 2025-01-09 | 23 | 1177 | 30 | 195 | 97 | 1322 |
 
 ## Release 资产
 
@@ -96,4 +106,4 @@ v2 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:44:32Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:13:52Z._

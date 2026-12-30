@@ -24,6 +24,16 @@ Total: **111,493** lines of code across **606** files in the top 5 languages.
 | Xml | 4,986 | 1 | 95 | 18 |
 | Css | 1,543 | 38 | 357 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (1/10) — Found 5/26 approved changesets -- score normalized to 1
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+
 ## Source
 
 - **Upstream**: <https://github.com/miniflux/v2>
@@ -38,7 +48,7 @@ Total: **111,493** lines of code across **606** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,095 · **Forks**: 1,020 · **Open issues**: 1,576 · **Contributors**: 333
+- **Stars**: 10,100 · **Forks**: 1,020 · **Open issues**: 1,576 · **Contributors**: 333
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **111,493** lines of code across **606** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 81 | 12 | 8 | 4 | 63 |
-| last60d | 2026-10-30 | 3 | 183 | 22 | 12 | 7 | 176 |
-| 90d | 2026-09-30 | 4 | 215 | 23 | 19 | 8 | 234 |
-| last180d | 2026-07-02 | 5 | 268 | 30 | 32 | 23 | 285 |
-| 360d | 2026-01-03 | 12 | 617 | 30 | 69 | 48 | 653 |
-| last720d | 2025-01-08 | 23 | 1178 | 30 | 196 | 97 | 1322 |
+| 30d | 2026-11-30 | 1 | 79 | 12 | 8 | 4 | 63 |
+| last60d | 2026-10-31 | 3 | 176 | 22 | 11 | 7 | 176 |
+| 90d | 2026-10-01 | 4 | 214 | 23 | 19 | 8 | 234 |
+| last180d | 2026-07-03 | 5 | 267 | 30 | 32 | 23 | 285 |
+| 360d | 2026-01-04 | 12 | 616 | 30 | 69 | 48 | 653 |
+| last720d | 2025-01-09 | 23 | 1177 | 30 | 195 | 97 | 1322 |
 
 ## Release assets
 
@@ -96,4 +106,4 @@ Install metadata for v2 lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:44:31Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:52Z._
