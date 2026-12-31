@@ -2,8 +2,8 @@
   srcname: v2
   binname: v2
   visiblename: v2
-  version: 0.19.0
-  origversion: 0.19.0-1
+  version: 0.19.1
+  origversion: 0.19.1-1
   status: unique
   summary: A local-first, privacy oriented rich text editor with Git-style version control
   maintainers:
@@ -14,8 +14,8 @@
   srcname: v2-bin
   binname: v2-bin
   visiblename: v2-bin
-  version: 0.19.0
-  origversion: 0.19.0-1
+  version: 0.19.1
+  origversion: 0.19.1-1
   status: unique
   summary: A local-first, privacy oriented rich text editor with Git-style version control
   maintainers:
@@ -29,7 +29,7 @@
   visiblename: v2
   version: 0.19.0
   origversion: 0.19.0-1
-  status: unique
+  status: outdated
   summary: A local-first, privacy oriented rich text editor with Git-style version control
   maintainers:
     - alerque@aur
@@ -41,7 +41,7 @@
   visiblename: v2-bin
   version: 0.19.0
   origversion: 0.19.0-1
-  status: unique
+  status: outdated
   summary: A local-first, privacy oriented rich text editor with Git-style version control
   maintainers:
     - stathismor@aur
