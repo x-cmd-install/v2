@@ -26,11 +26,10 @@ Total: **111,697** lines of code across **607** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.6 / 10**
+Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 5/26 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
@@ -48,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,100 · **Forks**: 1,025 · **Open issues**: 1,577 · **Contributors**: 335
+- **Stars**: 10,103 · **Forks**: 1,028 · **Open issues**: 1,577 · **Contributors**: 334
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 2577 · **Open PRs**: 31 · **Closed issues**: 1315 · **Open issues**: 262 · **Commits**: 3308
+- **Releases**: 86 · **Merged PRs**: 2576 · **Open PRs**: 33 · **Closed issues**: 1315 · **Open issues**: 262 · **Commits**: 3308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 80 | 13 | 9 | 4 | 68 |
-| last60d | 2026-11-01 | 3 | 174 | 21 | 12 | 7 | 181 |
-| 90d | 2026-10-02 | 4 | 217 | 24 | 20 | 8 | 239 |
-| last180d | 2026-07-04 | 5 | 270 | 31 | 33 | 23 | 290 |
-| 360d | 2026-01-05 | 12 | 615 | 31 | 70 | 48 | 658 |
-| last720d | 2025-01-10 | 23 | 1180 | 31 | 196 | 97 | 1327 |
+| 30d | 2026-12-02 | 1 | 76 | 15 | 9 | 4 | 68 |
+| last60d | 2026-11-02 | 3 | 173 | 22 | 11 | 7 | 181 |
+| 90d | 2026-10-03 | 4 | 216 | 26 | 20 | 8 | 239 |
+| last180d | 2026-07-05 | 5 | 268 | 33 | 32 | 23 | 290 |
+| 360d | 2026-01-06 | 12 | 611 | 33 | 70 | 47 | 658 |
+| last720d | 2025-01-11 | 23 | 1177 | 33 | 196 | 97 | 1327 |
 
 ## Release assets
 
@@ -106,4 +105,4 @@ Install metadata for v2 lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:20:24Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:18Z._
